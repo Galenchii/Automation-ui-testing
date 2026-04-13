@@ -1,0 +1,41 @@
+skillo-test-automation/
+│
+├── pom.xml
+├── testng.xml
+├── README.md
+│
+├── src
+│   ├── main
+│   │   └── java
+│   │       └── com
+│   │           └── skillo
+│   │               ├── config
+│   │               │   └── Config.java
+│   │               ├── core
+│   │               │   ├── DriverFactory.java
+│   │               │   └── BasePage.java
+│   │               ├── pages
+│   │               │   ├── LoginPage.java
+│   │               │   ├── HomePage.java
+│   │               │   ├── ProfilePage.java
+│   │               │   └── PostPage.java
+│   │               └── utils
+│   │                   ├── WaitUtils.java
+│   │                   └── ScreenshotUtils.java
+│   │
+│   └── test
+│       └── java
+│           └── com
+│               └── skillo
+│                   ├── base
+│                   │   └── BaseTest.java
+│                   ├── tests
+│                   │   ├── LoginTests.java
+│                   │   ├── NavigationTests.java
+│                   │   ├── ProfileTests.java
+│                   │   ├── PostTests.java
+│                   │   └── NegativeTests.java
+│                   └── listeners
+│                       └── TestListener.java
+│
+└── screenshots
